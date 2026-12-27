@@ -1,16 +1,9 @@
 {
   "login": "AMIRAK-code",
   "source": "https://github.com/users/AMIRAK-code/contributions",
-  "snapshotUtc": "2026-12-26T11:01Z",
+  "snapshotUtc": "2026-12-27T11:12Z",
   "reportedTotal": 994,
   "days": [
-    {"date":"2025-12-21","count":0},
-    {"date":"2025-12-22","count":0},
-    {"date":"2025-12-23","count":0},
-    {"date":"2025-12-24","count":0},
-    {"date":"2025-12-25","count":0},
-    {"date":"2025-12-26","count":0},
-    {"date":"2025-12-27","count":0},
     {"date":"2025-12-28","count":0},
     {"date":"2025-12-29","count":0},
     {"date":"2025-12-30","count":0},
@@ -374,6 +367,7 @@
     {"date":"2026-12-23","count":0},
     {"date":"2026-12-24","count":0},
     {"date":"2026-12-25","count":0},
-    {"date":"2026-12-26","count":0}
+    {"date":"2026-12-26","count":0},
+    {"date":"2026-12-27","count":0}
   ]
 }
